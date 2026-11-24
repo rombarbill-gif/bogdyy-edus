@@ -1,0 +1,1 @@
+ALTER TABLE email_verification_codes ADD COLUMN IF NOT EXISTS code_salt TEXT;
