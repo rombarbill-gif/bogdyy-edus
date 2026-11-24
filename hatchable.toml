@@ -1,0 +1,6 @@
+name = "Bogdyy Edus"
+
+[auth]
+enabled = true
+providers = ["email"]
+signup = "invite"

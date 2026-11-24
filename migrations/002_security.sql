@@ -1,0 +1,1 @@
+ALTER TABLE app_profiles ADD COLUMN IF NOT EXISTS verified_until TIMESTAMPTZ;
