@@ -4,3 +4,27 @@ name = "Bogdyy Edus"
 enabled = true
 providers = ["email"]
 signup = "invite"
+
+[db.tables.academic_periods]
+read = "own"
+write = "own"
+
+[db.tables.activity_history]
+read = "own"
+write = "own"
+
+[db.tables.application_settings]
+read = "own"
+write = "own"
+
+[db.tables.email_verification_codes]
+read = "own"
+write = "own"
+
+[db.tables.grades]
+read = "own"
+write = "own"
+
+[db.tables.subjects]
+read = "own"
+write = "own"
