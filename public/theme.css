@@ -54,3 +54,12 @@
   .navbtn{padding:8px 10px;font-size:11px}
   .tablewrap tbody tr{padding:7px 8px}
 }
+/* Mobile modal visibility fixes */
+@media(max-width:560px){
+  .modalback{z-index:40!important}
+  .modal{max-height:calc(100dvh - env(safe-area-inset-top));padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+  .modal form{padding-bottom:8px}
+  .modal form>.btn.primary{position:sticky;bottom:0;z-index:3;width:100%;min-height:50px;margin-top:10px;box-shadow:0 -8px 18px var(--panel)}
+  .modal .confirmactions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .modal .confirmactions .btn{width:100%;min-height:48px}
+}
